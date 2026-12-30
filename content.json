@@ -1,0 +1,223 @@
+{
+  "appInfo": {
+    "organizationName": {
+      "ko": "Team WolfRain (임시 표기)",
+      "en": "Team WolfRain (Draft)",
+      "ja": "Team WolfRain（仮表記）",
+      "ar": "Team WolfRain (مؤقت)"
+    },
+    "organizationDescription": {
+      "ko": "나와 친해지는 작은 기록과 실행 도구를 만듭니다. (추후 회사·팀 소개 문구로 교체 예정)",
+      "en": "We build small tools to get closer to yourself through gentle logs and tiny steps.",
+      "ja": "自分と仲良くなるための小さな記録と実行のツールを作っています。",
+      "ar": "نصنع أدوات بسيطة للتقرب من الذات عبر التدوين الهادئ والخطوات الصغيرة."
+    },
+    "creditMembers": [
+      {
+        "role": {
+          "ko": "기획 · 디자인",
+          "en": "Planning · Design",
+          "ja": "企画 · デザイン",
+          "ar": "التخطيط · التصميم"
+        },
+        "name": {
+          "ko": "추후 입력",
+          "en": "TBD",
+          "ja": "後日入力",
+          "ar": "يُضاف لاحقاً"
+        }
+      },
+      {
+        "role": {
+          "ko": "Android · Rust 코어 개발",
+          "en": "Android · Rust Core Dev",
+          "ja": "Android · Rust コア開発",
+          "ar": "تطوير Android · Rust"
+        },
+        "name": {
+          "ko": "추후 입력",
+          "en": "TBD",
+          "ja": "後日入力",
+          "ar": "يُضاف لاحقاً"
+        }
+      },
+      {
+        "role": {
+          "ko": "번역 도움 및 검수",
+          "en": "Translation & Review",
+          "ja": "翻訳協力 · 監修",
+          "ar": "المساعدة في الترجمة والمراجعة"
+        },
+        "name": {
+          "ko": "추후 입력",
+          "en": "TBD",
+          "ja": "後日入力",
+          "ar": "يُضاف لاحقاً"
+        }
+      }
+    ],
+    "techStacks": [
+      {
+        "category": {
+          "ko": "Android UI",
+          "en": "Android UI",
+          "ja": "Android UI",
+          "ar": "واجهة Android"
+        },
+        "stack": "Kotlin, Jetpack Compose (Material 3)"
+      },
+      {
+        "category": {
+          "ko": "공유 코어",
+          "en": "Shared Core",
+          "ja": "共有コア",
+          "ar": "النواة المشتركة"
+        },
+        "stack": {
+          "ko": "Rust, UniFFI (Kotlin / JNA 브릿지)",
+          "en": "Rust, UniFFI (Kotlin / JNA Bridge)",
+          "ja": "Rust, UniFFI (Kotlin / JNA ブリッジ)",
+          "ar": "Rust, UniFFI (Kotlin / JNA Bridge)"
+        }
+      },
+      {
+        "category": {
+          "ko": "로컬 보안 저장소",
+          "en": "Encrypted Local Storage",
+          "ja": "ローカル暗号化保存",
+          "ar": "التخزين المحلي المشفر"
+        },
+        "stack": "SQLite + SQLCipher (AES-256), Android Keystore"
+      },
+      {
+        "category": {
+          "ko": "유틸리티",
+          "en": "Utilities",
+          "ja": "ユーティリティ",
+          "ar": "أدوات مساعدة"
+        },
+        "stack": "UUID v7, Chrono, AndroidX DocumentFile"
+      }
+    ]
+  },
+  "legalDocuments": [
+    {
+      "title": {
+        "ko": "서비스 이용약관",
+        "en": "Terms of Service",
+        "ja": "利用規約",
+        "ar": "شروط الاستخدام"
+      },
+      "summary": {
+        "ko": "앱 이용 기준과 로컬 기록 보관 원칙을 안내합니다.",
+        "en": "Basic usage guidelines and local-first storage principles.",
+        "ja": "アプリの利用基準とローカル保存の原則をご案内します。",
+        "ar": "إرشادات الاستخدام ومبادئ التخزين المحلي."
+      },
+      "detail": {
+        "ko": "본 문서는 임시 서비스 이용약관 안내입니다.\n\n친해지기(Self-Log)는 사용자의 감정 기록과 주간 목표 관리를 돕는 로컬 우선 도구입니다. 정식 서비스 이용약관 전문은 추후 확정 문서로 교체될 예정입니다.",
+        "en": "This is a placeholder Terms of Service notice.\n\nSelf-Log is a local-first tool designed to support mood observation and tiny weekly goals. The finalized terms will replace this notice in a future release.",
+        "ja": "本ページは仮の利用規約案内です。\n\nセルフログは気分観察と小さな週間目標を支えるローカル優先ツールです。正式な利用規約は後日更新されます。",
+        "ar": "هذه نسخة مؤقتة من شروط الاستخدام.\n\nسيلف لوق أداة محلية لدعم متابعة المشاعر والأهداف الأسبوعية الصغيرة. سيتم تحديث النص الرسمي لاحقاً."
+      }
+    },
+    {
+      "title": {
+        "ko": "개인정보 처리방침",
+        "en": "Privacy Policy",
+        "ja": "プライバシーポリシー",
+        "ar": "سياسة الخصوصية"
+      },
+      "summary": {
+        "ko": "모든 기록은 기기 내부 암호화 저장소에만 보관됩니다.",
+        "en": "All entries stay solely inside your device's encrypted storage.",
+        "ja": "すべての記録は端末内の暗号化ストレージにのみ保存されます。",
+        "ar": "تُحفظ جميع السجلات داخل التخزين المشفر على جهازك فقط."
+      },
+      "detail": {
+        "ko": "본 문서는 임시 개인정보 처리방침 안내입니다.\n\n사용자가 입력한 감정 기록, 행동 태그, 목표 데이터는 외부 서버로 전송되지 않으며 Android Keystore 키로 보호되는 SQLCipher(AES-256) 로컬 데이터베이스에만 저장됩니다. 정식 개인정보 처리방침은 추후 확정 문서로 교체될 예정입니다.",
+        "en": "This is a placeholder Privacy Policy notice.\n\nYour mood logs, activity tags, and goal records are never sent to external servers and remain solely in an AES-256 SQLCipher local database protected by Android Keystore.",
+        "ja": "本ページは仮のプライバシーポリシー案内です。\n\n入力された感情・行動・目標データは外部サーバーへ送信されず、Android Keystore で保護された SQLCipher (AES-256) 端末内 DB にのみ保管されます。",
+        "ar": "هذه نسخة مؤقتة من سياسة الخصوصية.\n\nلا يتم إرسال بيانات المشاعر أو الأنشطة أو الأهداف إلى أي خادم خارجي، وتُحفظ فقط في قاعدة بيانات SQLCipher (AES-256) محمية بـ Android Keystore."
+      }
+    },
+    {
+      "title": {
+        "ko": "오픈소스 라이선스",
+        "en": "Open Source Licenses",
+        "ja": "オープンソースライセンス",
+        "ar": "تراخيص المصادر المفتوحة"
+      },
+      "summary": {
+        "ko": "앱과 공유 코어에 포함된 주요 오픈소스 라이브러리를 안내합니다.",
+        "en": "Key open-source libraries included in the app and shared core.",
+        "ja": "アプリと共有コアに含まれる主な OSS ライブラリをご案内します。",
+        "ar": "أهم المكتبات مفتوحة المصدر المستخدمة في التطبيق والنواة."
+      },
+      "detail": {
+        "ko": "주요 오픈소스 구성 요소:\n• Jetpack Compose / AndroidX (Apache License 2.0)\n• UniFFI (Mozilla Public License 2.0)\n• rusqlite (MIT License)\n• SQLCipher / OpenSSL (BSD-style / Apache License 2.0)\n• uuid, chrono, thiserror (MIT / Apache License 2.0)\n• JNA (LGPL 2.1 / Apache License 2.0)",
+        "en": "Key Open Source Components:\n• Jetpack Compose / AndroidX (Apache License 2.0)\n• UniFFI (Mozilla Public License 2.0)\n• rusqlite (MIT License)\n• SQLCipher / OpenSSL (BSD-style / Apache License 2.0)\n• uuid, chrono, thiserror (MIT / Apache License 2.0)\n• JNA (LGPL 2.1 / Apache License 2.0)",
+        "ja": "主なオープンソース構成要素：\n• Jetpack Compose / AndroidX (Apache License 2.0)\n• UniFFI (Mozilla Public License 2.0)\n• rusqlite (MIT License)\n• SQLCipher / OpenSSL (BSD-style / Apache License 2.0)\n• uuid, chrono, thiserror (MIT / Apache License 2.0)\n• JNA (LGPL 2.1 / Apache License 2.0)",
+        "ar": "أبرز مكونات المصادر المفتوحة:\n• Jetpack Compose / AndroidX (Apache License 2.0)\n• UniFFI (Mozilla Public License 2.0)\n• rusqlite (MIT License)\n• SQLCipher / OpenSSL (BSD-style / Apache License 2.0)\n• uuid, chrono, thiserror (MIT / Apache License 2.0)\n• JNA (LGPL 2.1 / Apache License 2.0)"
+      }
+    }
+  ],
+  "qna": [
+    {
+      "question": {
+        "ko": "Q. 기록한 내용은 어디에 저장되나요?",
+        "en": "Q. Where are my entries stored?",
+        "ja": "Q. 記録した内容はどこに保存されますか？",
+        "ar": "س. أين تُحفظ تسجيلاتي؟"
+      },
+      "answer": {
+        "ko": "모든 기록과 목표는 외부 서버로 전송되지 않으며, 기기 내부의 AES-256 SQLCipher 암호화 저장소에만 보관됩니다.",
+        "en": "All entries and goals stay strictly on your device inside an AES-256 SQLCipher encrypted database and are never sent to external servers.",
+        "ja": "すべての記録と目標は外部サーバーへ送信されず、端末内の AES-256 SQLCipher 暗号化ストレージのみに保管されます。",
+        "ar": "تبقى جميع السجلات والأهداف داخل قاعدة بيانات SQLCipher مشفرة بـ AES-256 على جهازك فقط ولا تُرسل لأي خادم خارجي."
+      }
+    },
+    {
+      "question": {
+        "ko": "Q. 피드백 기간이 1일·2일·3일·일주일로 바뀌는 이유가 무엇인가요?",
+        "en": "Q. Why does the feedback cycle grow from 1d to 1 week?",
+        "ja": "Q. フィードバック周期が1日→2日→3日→1週間と伸びるのはなぜですか？",
+        "ar": "س. لماذا تتدرج دورة المراجعة من يوم إلى أسبوع؟"
+      },
+      "answer": {
+        "ko": "처음부터 일주일 목표를 채우는 부담을 줄이기 위해 1일 → 2일 → 3일 → 일주일 순서로 자연스럽게 리듬을 익히도록 설계했습니다.",
+        "en": "To reduce pressure when starting out, the cycle expands gradually (1d → 2d → 3d → 1 week) so you can build a gentle rhythm.",
+        "ja": "最初から1週間続ける負担を減らすため、短い期間から少しずつ自分のリズムを作れるようにしています。",
+        "ar": "لتخفيف الضغط عند البداية، تتوسع الدورة تدريجياً (1 يوم ← 2 يوم ← 3 أيام ← أسبوع) لتعتاد بوتيرتك الخاصة."
+      }
+    },
+    {
+      "question": {
+        "ko": "Q. 10초 룰 타이머는 꼭 목표와 연결해야 하나요?",
+        "en": "Q. Does the 10-second timer require a goal?",
+        "ja": "Q. 10秒ルールタイマーは目標がなくても使えますか？",
+        "ar": "س. هل يحتاج مؤقت 10 ثوانٍ إلى هدف مسبق؟"
+      },
+      "answer": {
+        "ko": "아니요. 목표와 무관하게 언제든 10초만 시작하고 멈춘 뒤, 방금 한 행동과 기분을 바로 기록할 수 있습니다.",
+        "en": "No. You can start the standalone 10s timer anytime, stop whenever you want, and immediately log what you did and felt.",
+        "ja": "はい。目標とは独立していつでも10秒だけ始められ、止めた直後にその行動と気分を記録できます。",
+        "ar": "لا، يمكنك تشغيله في أي وقت بشكل مستقل ثم تدوين ما فعلته وما شعرت به فور إيقافه."
+      }
+    },
+    {
+      "question": {
+        "ko": "Q. 기기를 바꾸면 기록을 옮길 수 있나요?",
+        "en": "Q. How can I transfer my logs to another device?",
+        "ja": "Q. 機種変更時に記録を移行できますか？",
+        "ar": "س. كيف أنقل سجلاتي إلى جهاز آخر؟"
+      },
+      "answer": {
+        "ko": "내 정보 > 마크다운 파일 관리하기에서 날짜별 .md 파일로 내보낸 뒤 새 기기에서 불러오기 하면 기록을 복원할 수 있습니다.",
+        "en": "Use My Info > Manage Markdown Files to export daily .md files, then import that folder on your new device.",
+        "ja": "マイ情報 > Markdownファイル管理から日付別 .md ファイルを書き出し、新しい端末で読み込むことで復元できます。",
+        "ar": "من معلوماتي > إدارة ملفات Markdown قم بتصدير ملفات .md اليومية ثم استوردها على جهازك الجديد."
+      }
+    }
+  ]
+}
