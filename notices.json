@@ -1,0 +1,62 @@
+{
+  "notices": [
+    {
+      "id": "2026-12-30-latest-update",
+      "category": "UPDATE",
+      "date": "2026-12-30",
+      "title": {
+        "ko": "최신 프리릴리즈 업데이트 안내",
+        "en": "Latest Pre-release Update",
+        "ja": "最新プレリリース更新のご案内",
+        "ar": "تحديث أحدث نسخة تجريبية"
+      },
+      "body": {
+        "ko": "원격 공지 자동 갱신, 업데이트 확인 다이얼로그, Play Protect 오탐 해결, 기록·로그 정렬 개선이 준비되었습니다. 아래 버튼으로 최신 버전을 확인하세요.",
+        "en": "Live remote notices, update status dialogs, Play Protect compatibility fix, and log sorting improvements are ready. Tap below to check for updates.",
+        "ja": "お知らせの自動更新、更新確認ダイアログ、Play Protect 誤検知対策、並び順改善に対応しました。下から最新バージョンを確認できます。",
+        "ar": "تحديث الإشعارات عن بُعد، وحوارات التحقق من التحديث، وإصلاح توافق Play Protect، وتحسين ترتيب السجلات أصبحت جاهزة."
+      },
+      "actionUrl": "https://github.com/team-WolfRain/self_Log-releases/releases/tag/latest",
+      "actionLabel": {
+        "ko": "업데이트 확인",
+        "en": "Check Update",
+        "ja": "更新を確認",
+        "ar": "التحقق من التحديث"
+      }
+    },
+    {
+      "id": "2026-12-29-local-privacy",
+      "category": "NOTICE",
+      "date": "2026-12-29",
+      "title": {
+        "ko": "로컬 암호화 저장 및 백업 안내",
+        "en": "Local Encrypted Storage & Backup",
+        "ja": "ローカル暗号化保存・バックアップのご案内",
+        "ar": "التخزين المحلي المشفر والنسخ الاحتياطي"
+      },
+      "body": {
+        "ko": "모든 기록과 목표는 기기 내부 암호화 저장소에만 보관되며 외부 서버로 전송되지 않습니다. 기기 변경 전에는 내 정보 > 마크다운 파일 관리하기에서 백업해 주세요.",
+        "en": "All logs and goals stay solely in encrypted storage on your device and are never uploaded. Back up via My Info > Manage Markdown Files before switching devices.",
+        "ja": "すべての記録と目標は端末内の暗号化ストレージのみに保存され、外部へ送信されません。機種変更前にマイ情報 > Markdownファイル管理からバックアップしてください。",
+        "ar": "تُحفظ جميع السجلات والأهداف داخل جهازك فقط ولا تُرسل إلى أي خادم خارجي. يُرجى النسخ الاحتياطي من معلوماتي > إدارة ملفات Markdown قبل تغيير الجهاز."
+      }
+    },
+    {
+      "id": "2026-12-28-tester-event",
+      "category": "EVENT",
+      "date": "2026-12-28",
+      "title": {
+        "ko": "초기 테스터 피드백 참여 안내",
+        "en": "Early Tester Feedback",
+        "ja": "初期テスター フィードバック募集",
+        "ar": "ملاحظات المختبرين الأوائل"
+      },
+      "body": {
+        "ko": "불편한 점이나 있었으면 하는 기능이 있다면 설정 > 피드백 보내기로 편하게 알려주세요. 실사용 의견을 반영해 계속 다듬고 있습니다.",
+        "en": "Share anything inconvenient or features you'd like via Settings > Send Feedback. Your input shapes the next update.",
+        "ja": "気づいた点や欲しい機能があれば、設定 > フィードバックを送るから気軽にお知らせください。",
+        "ar": "شاركنا أي صعوبة أو ميزة مقترحة عبر الإعدادات > إرسال ملاحظات لمساعدتنا في تحسين التطبيق."
+      }
+    }
+  ]
+}
